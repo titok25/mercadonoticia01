@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carregando...</title>
+    
+    <script type="text/javascript">
+        (function() {
+            // --- CONFIGURAÇÃO DOS LINKS ---
+            var urlMobile = "https://mercadolivecomdesconto.com/635749128"; // Link para Celular/Tablet
+            var urlDesktop = "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/02/25/mercado-livre-meli34-despenca-na-bolsa-de-nova-york-em-resposta-a-resultados-financeiros.ghtml";   // Link para Computador/Notebook
+
+            // Lista de identificadores de dispositivos móveis
+            var isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+            // Executa o redirecionamento
+            if (isMobile) {
+                window.location.replace(urlMobile);
+            } else {
+                window.location.replace(urlDesktop);
+            }
+        })();
+    </script>
+
+    <style>
+        body {
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #fff;
+        }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #d4af37; /* Tom dourado luxo */
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader"></div>
+</body>
+</html>
